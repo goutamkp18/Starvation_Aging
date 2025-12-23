@@ -1,0 +1,329 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium Medical-Grade Design System */
+
+@layer base {
+  :root {
+    /* Premium Medical Color Palette - Light Mode */
+    --background: 200 30% 98%;
+    --foreground: 210 25% 12%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 210 25% 12%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 25% 12%;
+    
+    /* Primary - Medical Teal/Cyan */
+    --primary: 192 85% 43%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 192 90% 55%;
+    --primary-light: 192 70% 92%;
+    
+    /* Secondary - Medical Blue */
+    --secondary: 217 75% 55%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 217 60% 92%;
+    
+    --muted: 200 20% 94%;
+    --muted-foreground: 210 15% 45%;
+    
+    /* Accent - Warm Orange */
+    --accent: 28 100% 58%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Status Colors */
+    --success: 152 70% 42%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 152 50% 92%;
+    
+    --warning: 38 95% 52%;
+    --warning-foreground: 0 0% 10%;
+    
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 50% 95%;
+    
+    --border: 200 25% 88%;
+    --input: 200 20% 92%;
+    --ring: 192 85% 43%;
+    
+    --radius: 1rem;
+    
+    /* Premium Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(192 85% 43%), hsl(192 90% 55%), hsl(217 75% 55%));
+    --gradient-secondary: linear-gradient(135deg, hsl(217 75% 55%), hsl(230 70% 60%));
+    --gradient-hero: linear-gradient(180deg, hsl(200 50% 98%) 0%, hsl(192 40% 94%) 50%, hsl(217 40% 96%) 100%);
+    --gradient-danger: linear-gradient(135deg, hsl(0 75% 55%), hsl(15 85% 60%));
+    --gradient-success: linear-gradient(135deg, hsl(152 70% 42%), hsl(168 70% 50%));
+    --gradient-accent: linear-gradient(135deg, hsl(28 100% 58%), hsl(38 100% 62%));
+    --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.1));
+    
+    /* Premium Shadows */
+    --shadow-soft: 0 2px 12px hsl(192 85% 43% / 0.08);
+    --shadow-medium: 0 4px 24px hsl(192 85% 43% / 0.12);
+    --shadow-strong: 0 8px 40px hsl(192 85% 43% / 0.18);
+    --shadow-glow: 0 0 50px hsl(192 90% 55% / 0.35);
+    --shadow-card: 0 4px 20px hsl(210 20% 20% / 0.06), 0 1px 3px hsl(210 20% 20% / 0.04);
+    
+    /* Glassmorphism */
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --glass-shadow: 0 8px 32px hsl(210 20% 20% / 0.1);
+    
+    --sidebar-background: 200 25% 97%;
+    --sidebar-foreground: 210 20% 20%;
+    --sidebar-primary: 192 85% 43%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 200 20% 94%;
+    --sidebar-accent-foreground: 210 20% 20%;
+    --sidebar-border: 200 25% 90%;
+    --sidebar-ring: 192 85% 43%;
+  }
+
+  .dark {
+    /* Premium Medical Color Palette - Dark Mode */
+    --background: 215 30% 8%;
+    --foreground: 200 15% 92%;
+    
+    --card: 215 25% 12%;
+    --card-foreground: 200 15% 92%;
+    
+    --popover: 215 25% 12%;
+    --popover-foreground: 200 15% 92%;
+    
+    /* Primary - Medical Teal/Cyan */
+    --primary: 192 80% 50%;
+    --primary-foreground: 215 30% 8%;
+    --primary-glow: 192 85% 60%;
+    --primary-light: 192 50% 20%;
+    
+    /* Secondary - Medical Blue */
+    --secondary: 217 70% 55%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 217 40% 20%;
+    
+    --muted: 215 20% 16%;
+    --muted-foreground: 200 15% 55%;
+    
+    /* Accent - Warm Orange */
+    --accent: 28 90% 55%;
+    --accent-foreground: 215 30% 8%;
+    
+    /* Status Colors */
+    --success: 152 65% 45%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 152 40% 15%;
+    
+    --warning: 38 90% 50%;
+    --warning-foreground: 215 30% 8%;
+    
+    --destructive: 0 70% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-light: 0 40% 18%;
+    
+    --border: 215 25% 20%;
+    --input: 215 25% 18%;
+    --ring: 192 80% 50%;
+    
+    /* Premium Gradients - Dark Mode */
+    --gradient-primary: linear-gradient(135deg, hsl(192 80% 50%), hsl(192 85% 60%), hsl(217 70% 55%));
+    --gradient-secondary: linear-gradient(135deg, hsl(217 70% 55%), hsl(230 65% 55%));
+    --gradient-hero: linear-gradient(180deg, hsl(215 30% 8%) 0%, hsl(215 35% 12%) 50%, hsl(220 30% 10%) 100%);
+    --gradient-danger: linear-gradient(135deg, hsl(0 70% 52%), hsl(15 80% 55%));
+    --gradient-success: linear-gradient(135deg, hsl(152 65% 45%), hsl(168 65% 48%));
+    --gradient-accent: linear-gradient(135deg, hsl(28 90% 55%), hsl(38 95% 58%));
+    --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+    
+    /* Premium Shadows - Dark Mode */
+    --shadow-soft: 0 2px 12px hsl(0 0% 0% / 0.3);
+    --shadow-medium: 0 4px 24px hsl(0 0% 0% / 0.4);
+    --shadow-strong: 0 8px 40px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 50px hsl(192 85% 60% / 0.25);
+    --shadow-card: 0 4px 20px hsl(0 0% 0% / 0.3), 0 1px 3px hsl(0 0% 0% / 0.2);
+    
+    /* Glassmorphism - Dark Mode */
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --glass-shadow: 0 8px 32px hsl(0 0% 0% / 0.4);
+    
+    --sidebar-background: 215 25% 10%;
+    --sidebar-foreground: 200 15% 85%;
+    --sidebar-primary: 192 80% 50%;
+    --sidebar-primary-foreground: 215 30% 8%;
+    --sidebar-accent: 215 20% 16%;
+    --sidebar-accent-foreground: 200 15% 85%;
+    --sidebar-border: 215 25% 18%;
+    --sidebar-ring: 192 80% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  /* Section scroll animations */
+  .section-animate {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .section-animate.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer components {
+  /* Premium Glass Card */
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50 rounded-2xl;
+    box-shadow: var(--shadow-card);
+  }
+
+  .glass-card-strong {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    @apply rounded-2xl;
+  }
+
+  /* Premium Button Glow */
+  .btn-glow {
+    @apply relative overflow-hidden transition-all duration-300;
+  }
+
+  .btn-glow::before {
+    content: '';
+    @apply absolute inset-0 opacity-0 transition-opacity duration-300;
+    background: radial-gradient(circle at center, hsl(192 90% 55% / 0.4), transparent 70%);
+  }
+
+  .btn-glow:hover::before {
+    @apply opacity-100;
+  }
+
+  /* Animated Background Shapes */
+  .floating-shape {
+    @apply absolute rounded-full opacity-20 blur-3xl;
+    animation: float 20s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0) translateX(0) scale(1); }
+    25% { transform: translateY(-20px) translateX(10px) scale(1.05); }
+    50% { transform: translateY(-10px) translateX(-10px) scale(0.95); }
+    75% { transform: translateY(-30px) translateX(5px) scale(1.02); }
+  }
+
+  /* Premium Progress Bar */
+  .progress-premium {
+    @apply h-3 rounded-full overflow-hidden;
+    background: linear-gradient(90deg, hsl(var(--muted)), hsl(var(--muted)));
+  }
+
+  .progress-premium-fill {
+    @apply h-full rounded-full transition-all duration-1000 ease-out;
+    background: var(--gradient-primary);
+    box-shadow: 0 2px 8px hsl(192 85% 43% / 0.4);
+  }
+
+  /* Scan Frame Overlay */
+  .scan-frame {
+    @apply absolute inset-8 border-4 border-dashed border-primary/60 rounded-3xl pointer-events-none;
+    background: linear-gradient(135deg, transparent 40%, hsl(192 85% 43% / 0.05) 100%);
+  }
+
+  .scan-frame::before,
+  .scan-frame::after {
+    content: '';
+    @apply absolute w-8 h-8 border-primary;
+  }
+
+  .scan-frame::before {
+    @apply top-0 left-0 border-t-4 border-l-4 rounded-tl-lg -translate-x-1 -translate-y-1;
+  }
+
+  .scan-frame::after {
+    @apply bottom-0 right-0 border-b-4 border-r-4 rounded-br-lg translate-x-1 translate-y-1;
+  }
+
+  /* Capture Button Glow */
+  .capture-btn {
+    @apply w-20 h-20 rounded-full border-4 border-white shadow-xl flex items-center justify-center transition-all duration-200;
+    background: var(--gradient-primary);
+    box-shadow: 0 0 30px hsl(192 85% 50% / 0.5), 0 4px 20px hsl(0 0% 0% / 0.2);
+  }
+
+  .capture-btn:hover {
+    @apply scale-105;
+    box-shadow: 0 0 50px hsl(192 85% 50% / 0.6), 0 6px 30px hsl(0 0% 0% / 0.3);
+  }
+
+  .capture-btn:active {
+    @apply scale-95;
+  }
+
+  /* Risk Gauge */
+  .risk-gauge {
+    @apply relative w-full max-w-xs mx-auto;
+  }
+
+  .risk-gauge-arc {
+    @apply w-full;
+  }
+
+  .risk-gauge-needle {
+    @apply absolute bottom-0 left-1/2 origin-bottom transition-transform duration-1000 ease-out;
+    transform-origin: center bottom;
+  }
+}
+
+@layer utilities {
+  /* Text Gradient */
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+  .text-gradient-secondary {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-secondary);
+  }
+
+  /* Background Gradient */
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-glass {
+    background: var(--gradient-glass);
+  }
+
+  /* Animation Delays */
+  .animation-delay-100 { animation-delay: 100ms; }
+  .animation-delay-200 { animation-delay: 200ms; }
+  .animation-delay-300 { animation-delay: 300ms; }
+  .animation-delay-400 { animation-delay: 400ms; }
+  .animation-delay-500 { animation-delay: 500ms; }
+}
